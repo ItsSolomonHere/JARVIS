@@ -1,0 +1,26 @@
+# J.A.R.V.I.S. — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# AI Brain
+ollama>=0.1.0
+
+# Voice Recognition
+openai-whisper>=20231117
+sounddevice>=0.4.6
+scipy>=1.11.0
+numpy>=1.24.0
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.13
+
+# Text-to-Speech
+pyttsx3>=2.90
+
+# System Automation
+psutil>=5.9.0
+pyautogui>=0.9.54
+
+# UI / Terminal
+rich>=13.0.0
+
+# Wake Word (optional — install separately)
+# openwakeword>=0.5.0
